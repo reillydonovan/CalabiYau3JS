@@ -1,0 +1,30 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+npm-debug.log*
+
+# Optional: If you ever add a build step
+node_modules/
+dist/
+build/
+.cache/
+
+# Environment files (if added later)
+.env
+.env.local
+.env.*.local
